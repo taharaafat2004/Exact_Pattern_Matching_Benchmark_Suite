@@ -1,0 +1,6 @@
+>demo_gene_1 Synthetic DNA example for the exact matching practical
+ATGACGTTACGATGACGTTACGATGACCTGATGACGTTACGATGAC
+>demo_gene_2 Synthetic DNA example containing a different pattern frequency
+TTACGATGACGATGACGTTACGATGACG
+>demo_gene_3 Short DNA example used for edge-case demonstrations
+ACGACGTACGACG
